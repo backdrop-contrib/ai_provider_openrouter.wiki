@@ -1,3 +1,5 @@
+## AI Provider OpenRouter
+
 Connect Backdrop’s AI features to models from several AI services through one OpenRouter account. Choose which models your site can use for chat, images, embeddings, or audio. Available operations depend on the selected model.
 
 ## Set up
